@@ -1,0 +1,25 @@
+{
+  "name": "formularios-alquileres-y-desahucios-demandas-3",
+  "version": "1.0.0",
+  "description": "Alquileres y desahucios — Demandas y solicitudes III: 20 formularios revisados el 25-11-2026, cada uno convertido en una skill que lo rellena paso a paso. Para los arrendamientos urbanos y rústicos: contratos de vivienda y de local, cesión y subarriendo, actualización de renta, obras, fianza, requerimientos y burofaxes, desahucio por impago, por expiración del plazo y por precario, y reclamación de rentas. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+  "author": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "displayName": "Alquileres y desahucios — Demandas y solicitudes III · España",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://jurisprudenciator.lexiaipro.org/politica-de-privacidad",
+  "supportUrl": "https://jurisprudenciator.lexiaipro.org/incidencias",
+  "homepage": "https://jurisprudenciator.lexiaipro.org",
+  "termsOfServiceUrl": "https://jurisprudenciator.lexiaipro.org/terminos-y-condiciones",
+  "keywords": [
+    "jurisprudenciator",
+    "legal",
+    "españa",
+    "formularios",
+    "modelos",
+    "civil",
+    "arrendamientos"
+  ],
+  "repository": "https://github.com/DerechoVirtual/formularios-alquileres-y-desahucios-demandas-3"
+}
